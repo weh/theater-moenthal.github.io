@@ -1,7 +1,7 @@
 {{- $person := index .people .credit.person -}}
 {{- with $person -}}
   {{ $fallback := "images/people/person.jpg" }}
-  {{ $image := .image | default $fallback }}
+  {{ $image := $.credit.image | default .image | default $fallback }}
   {{ $widthVariation := sub (math.Floor (mul (math.Rand) 21)) 10 }}
   {{ $tapeWidth := div (mul 122 (add 100 $widthVariation)) 100 }}
   {{ $tapeOffset := sub (math.Floor (mul (math.Rand) 21)) 10 }}

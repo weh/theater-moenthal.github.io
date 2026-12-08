@@ -167,6 +167,9 @@ footer { margin-top: auto; }
 .light-button:hover { background: #ffe09c; color: var(--ink); }
 
 .credits, .archive { padding: 90px 0; }
+.team-photo { padding: 0 0 90px; }
+.team-photo h2 { margin: 0 0 28px; font-family: "Libre Caslon Display", serif; font-size: clamp(2.8rem, 5vw, 4.5rem); font-weight: 400; line-height: 1; }
+.team-photo img { width: 100%; height: auto; border: 2px solid var(--border); box-shadow: var(--shadow); }
 .credits > h2, .archive > h1, .archive > h2 { margin: 10px 0 38px; font-family: "Libre Caslon Display", serif; font-size: clamp(2.8rem, 5vw, 4.5rem); font-weight: 400; line-height: 1; }
 .credit-group + .credit-group { margin-top: 42px; }
 .credit-group > h2, .credit-group > h3, .archive-play h3 { margin: 0 0 18px; font-size: 15px; letter-spacing: .1em; text-transform: uppercase; }

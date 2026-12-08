@@ -19,6 +19,7 @@ description: >-
 #   - heading: Besetzung
 #     entries:
 #       - person: anna-muster
+#         image: images/people/anna-muster-special.jpg # Optional production-specific override
 #         role:
 #           name: Frau Müller
 #           description: Optionale Rollenbeschreibung
@@ -28,29 +29,10 @@ description: >-
 #         role:
 #           name: Regie
 credits:
-  - heading: Hinter der Bühne
-    entries:
-      - person: joerg-birrfelder
-        role:
-          name: Regie
-      - person: dieter-bielmann
-        role:
-          name: Souffleur
-      - person: carmen-baumann
-        role:
-          name: Coiffeur/Maske
-      - person: brigitte-lauechli
-        role:
-          name: Requisiten/Bühnenbild
-      - person: alwin-frei
-        role:
-          name: Requisiten/Bühnenbild
-      - person: rene-foroni
-        role:
-          name: Bühnenbau
   - heading: Spieler
     entries:
       - person: luki-merkli
+        image: images/people/luki-merkli-2027.png
         role:
           name: Valentin Abegg
           description: Angehender Gardist der Schweizergarde
@@ -59,22 +41,27 @@ credits:
           name: Corine Salzmann
           description: Standesbeamtin
       - person: jana-suter
+        image: images/people/jana-suter-2027.png
         role:
           name: Sara Corti
           description: Schauspielerin
       - person: kaethi-keller
+        image: images/people/kaethi-keller-2027.png
         role:
           name: Regula Abegg
           description: Valentins Mutter
       - person: roland-inderwildi
+        image: images/people/roland-inderwildi-2027.png
         role:
           name: Felix Abegg
           description: Valentins Vater
       - person: patrik-wehrli
+        image: images/people/patrik-wehrli-2027.png
         role:
           name: Ernst Wälchli
           description: Hauptmann der Schweizergarde
       - person: erika-birrfelder
+        image: images/people/erika-birrfelder-2027.png
         role:
           name: Cecile Burger
           description: Kantonsbeamtin
@@ -87,8 +74,8 @@ venue:
   address: Bürersteigstrasse 103 · 5237 Mönthal
   boxOffice: Abendkasse ab 19 Uhr
 ticketPrices:
-  adults: CHF 24.–
-  children: CHF 12.–
+  adults: CHF 18.–
+  children: CHF 5.–
 reservation:
   phone: "056 284 23 94"
   telephoneLink: "+41562842394"
