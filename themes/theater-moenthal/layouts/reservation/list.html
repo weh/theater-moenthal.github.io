@@ -1,9 +1,25 @@
 {{ define "main" }}
   <section class="reservation-page wrap" aria-labelledby="reservation-title">
-    <p class="eyebrow">Reservation</p>
     <h1 id="reservation-title">{{ .Title }}</h1>
     <div class="reservation-message">
       {{ .Content }}
+    </div>
+
+    <div class="reservation-links">
+      <a class="reservation-poster-link" href="https://eventfrog.ch/de/p/gruppen/theater-moenthal-alles-fuer-de-pabst-7522951755975390665.html" target="_blank" rel="noopener noreferrer" aria-label="Reservation auf Eventfrog öffnen">
+        <div class="poster">
+          <img src="{{ "images/vorhang-eventfrog.png" | relURL }}" alt="Plakat von Alles für de Papst">
+          <div class="poster-cap">
+            <small>Reservation</small>
+            <h2>Alles für de Papst</h2>
+            <span>Auf Eventfrog öffnen</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="reservation-qr-link" href="https://eventfrog.ch/de/p/gruppen/theater-moenthal-alles-fuer-de-pabst-7522951755975390665.html" target="_blank" rel="noopener noreferrer" aria-label="QR-Code zur Reservation auf Eventfrog öffnen">
+        <img src="{{ "images/2027-eventfrog-qr.jpeg" | relURL }}" alt="QR-Code zur Reservation auf Eventfrog">
+      </a>
     </div>
   </section>
 {{ end }}

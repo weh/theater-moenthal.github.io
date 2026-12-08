@@ -97,8 +97,16 @@ main { flex: 1 0 auto; min-height: 60vh; }
 }
 .coming-soon .intro { max-width: 620px; }
 .reservation-page { padding: 110px 0 140px; }
-.reservation-message { max-width: 560px; color: var(--muted); font-size: 20px; }
+.reservation-message { max-width: 700px; color: var(--muted); font-size: 20px; }
 .reservation-message p { margin: 0; }
+.reservation-links { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; margin-top: 64px; }
+.reservation-poster-link { display: block; max-width: 520px; }
+.reservation-poster-link:hover { color: inherit; }
+.reservation-poster-link .poster { transition: transform .2s ease, box-shadow .2s ease; }
+.reservation-poster-link:hover .poster { box-shadow: 0 20px 42px #32251a; transform: rotate(-1.6deg) translateY(-4px); }
+.reservation-qr-link { display: block; max-width: 480px; padding: 20px; background: var(--paper-light); box-shadow: var(--shadow); }
+.reservation-qr-link img { width: 100%; aspect-ratio: 1; object-fit: contain; }
+.reservation-qr-link:hover { color: inherit; }
 footer { margin-top: auto; }
 .breadcrumb { padding: 35px 0 10px; color: var(--muted); font-size: 14px; }
 .breadcrumb a { font-weight: 700; }
@@ -249,7 +257,7 @@ footer { padding: 54px 0; background: var(--ink); color: #f8eedf; }
   .poster-cap { right: 20px; bottom: 20px; left: 20px; padding: 16px; }
   .hero-dates { grid-template-columns: 1fr; gap: 14px; }
   .note { display: block; margin: 22px 0 0; }
-  .show-list, .person-grid, .archive-list, .archive-preview, .archive-preview .archive-list { grid-template-columns: 1fr; }
+  .show-list, .person-grid, .archive-list, .archive-preview, .archive-preview .archive-list, .reservation-links { grid-template-columns: 1fr; }
   .show, .show:nth-child(2n) { border-right: 0; }
   .show:last-child { border-bottom: 0; }
   .foot { align-items: start; flex-direction: column; }

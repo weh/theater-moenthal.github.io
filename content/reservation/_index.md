@@ -3,5 +3,4 @@ title: Platz reservieren
 description: Informationen zur Reservation werden in Kürze aktualisiert.
 ---
 
-Die Informationen zur Reservation werden in Kürze aktualisiert.
-Bitte schauen Sie bald wieder vorbei.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vel sem at erat commodo tincidunt. Proin vitae justo nec libero facilisis posuere.
