@@ -37,6 +37,7 @@ credits:
           name: Valentin Abegg
           description: Angehender Gardist der Schweizergarde
       - person: barbara-widmer
+        image: images/people/barbara-widmer-2027.png
         role:
           name: Corine Salzmann
           description: Standesbeamtin
@@ -66,6 +67,7 @@ credits:
           name: Cecile Burger
           description: Kantonsbeamtin
       - person: evi-fedrizzi
+        image: images/people/evi-fedrizzi-2027.png
         role:
           name: Martha Anderhub
           description: Ältere Dame
