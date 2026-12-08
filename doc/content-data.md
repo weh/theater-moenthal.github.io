@@ -32,3 +32,14 @@ credits:
 ```
 
 Weitere Gruppen sind möglich, etwa `Technik`, `Maske` oder `Musik`. Eintrag und Gruppe werden nur angezeigt, wenn die referenzierte Personen-ID existiert.
+
+## Vorstellungen verlinken
+
+In `data/current-play.yaml` kann jede Vorstellung optional einen eigenen `link` erhalten. Der Link öffnet sich in einem neuen Tab. Ohne `link` wird die Vorstellung ohne Verlinkung angezeigt.
+
+```yaml
+performances:
+  - datetime: 2027-01-23T20:15:00+01:00
+    available: true
+    link: https://example.com/reservation
+```

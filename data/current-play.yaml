@@ -84,10 +84,14 @@ reservation:
   hours: Ab dem 6.Januar 2027 von 18:00-19:30 Uhr
 performances:
   - datetime: 2027-01-23T20:15:00+01:00
+    link: https://eventfrog.ch/de/p/theater-buehne/theater/theater-moenthal-alles-fuer-de-pabst-moenthal-7517526229936817993.html
     available: true
   - datetime: 2027-01-24T13:15:00+01:00
+    link: https://eventfrog.ch/de/p/theater-buehne/theater/theater-moenthal-alles-fuer-de-pabst-moenthal-7517532251493500844.html
     available: true
   - datetime: 2027-01-29T20:15:00+01:00
+    link: https://eventfrog.ch/de/p/theater-buehne/theater/theater-moenthal-alles-fuer-de-pabst-moenthal-7517532251552221101.html
     available: true
   - datetime: 2027-01-30T20:15:00+01:00
+    link: https://eventfrog.ch/de/p/theater-buehne/theater/theater-moenthal-alles-fuer-de-pabst-moenthal-7517532251615135662.html
     available: true

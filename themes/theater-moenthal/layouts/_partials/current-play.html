@@ -36,6 +36,7 @@
       <div class="show-list">
         {{ range .performances }}
           <article class="show">
+            {{ with .link }}<a class="show-link" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ end }}
             <time datetime="{{ time.Format "2006-01-02T15:04:05Z07:00" .datetime }}">
               <span class="day">{{ time.Format "02" .datetime }}</span>
               <span>
@@ -48,6 +49,7 @@
                 {{ end }}
               </span>
             </time>
+            {{ with .link }}</a>{{ end }}
           </article>
         {{ end }}
       </div>

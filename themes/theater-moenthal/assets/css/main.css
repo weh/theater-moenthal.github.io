@@ -97,7 +97,7 @@ main { flex: 1 0 auto; min-height: 60vh; }
 }
 .coming-soon .intro { max-width: 620px; }
 .reservation-page { padding: 110px 0 140px; }
-.reservation-message { max-width: 700px; color: var(--muted); font-size: 20px; }
+.reservation-message { color: var(--muted); font-size: 20px; }
 .reservation-message p { margin: 0; }
 .reservation-links { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; margin-top: 64px; }
 .reservation-poster-link { display: block; max-width: 520px; }
@@ -158,8 +158,10 @@ footer { margin-top: auto; }
 .performance-intro { margin: 0; text-align: right; opacity: .9; }
 .show-list { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid #ffffff55; }
 .show { padding: 28px 30px; border-right: 1px solid #ffffff55; }
-.show:first-child { padding-left: 0; }
 .show:last-child { border-right: 0; }
+.show-link { display: block; color: inherit; text-decoration: none; }
+.show:has(.show-link:hover), .show:has(.show-link:focus-visible) { background: #ffffff1a; }
+.show-link:hover, .show-link:focus-visible { color: inherit; }
 .show time { display: grid; grid-template-columns: auto 1fr; gap: 20px; align-items: center; }
 .day { font-family: "Libre Caslon Display", serif; font-size: 45px; line-height: 1; }
 .show strong, .show small, .show .available, .show .sold-out { display: block; }
